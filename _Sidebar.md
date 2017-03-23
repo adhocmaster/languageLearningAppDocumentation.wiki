@@ -18,3 +18,6 @@
    1. Rest Helpers
    2. Conventions
 
+4. Installation
+   * [Requirements](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Installation)
+
