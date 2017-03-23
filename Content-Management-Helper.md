@@ -1,5 +1,8 @@
-Methods:
+### 1. Finding an entity in a observable collection by id
 
     TEntity Find<TEntity>( ObservableCollection<TEntity> collection, long id ) where TEntity : BasicContent
 
-Finds an item of type BasicContent from and observable collection by "**id**".
+
+### 2. Updating an entity in a observable collection
+
+    void Update<TEntity>( ObservableCollection<TEntity> collection, TEntity updateEntity ) where TEntity : BasicContent
