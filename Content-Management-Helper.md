@@ -2,7 +2,7 @@
 
     TEntity Find<TEntity>( ObservableCollection<TEntity> collection, long id ) where TEntity : BasicContent
 
-###Sample usage
+#### Sample usage
                     contentManagementHelper
                         .Find<Sentence>(
 
@@ -14,6 +14,6 @@
 
     void Update<TEntity>( ObservableCollection<TEntity> collection, TEntity updateEntity ) where TEntity : BasicContent
 
-### Sample usage
+#### Sample usage
     
     contentManagementHelper.Update<Sentence>( Sentences, sentence );
