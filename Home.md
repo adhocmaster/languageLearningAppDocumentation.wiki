@@ -4,10 +4,10 @@ This wiki is for both desktop and backend developers for Language Learning Appli
 
 # Index
 
-1. 1 Data Model
-1. 1.   1.1 Content
-1. 1.   1.2 Class
-1. 1.   1.3 User
+1. Data Model
+ 1.   Content
+ 1. Class
+ 1. User
 1. 2 Desktop
 1.   2.1 WPF
 1.   2.2 Data Layer
