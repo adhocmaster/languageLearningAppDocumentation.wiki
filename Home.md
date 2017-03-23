@@ -13,6 +13,6 @@ This wiki is for both desktop and backend developers for Language Learning Appli
   2. Data Layer
   3. Conventions
 3. Backend
-⋅⋅* Rest Helpers
-⋅⋅* Conventions
+* * Rest Helpers
+* * Conventions
 
