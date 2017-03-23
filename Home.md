@@ -9,10 +9,20 @@ This wiki is for both desktop and backend developers for Language Learning Appli
    2. Class
    3. User
 2. Desktop
-   1. WPF
-   2. Data Layer
-   3. Conventions
+   * App Architecture
+      * Unity Container
+   * WPF
+      * [Snack Bar]
+      * [View Model]
+      * [Creating a page](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Creating-a-page)
+      * [Content management helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Content-Management-Helper)
+      * [BasePage Helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/BasePage-Helper-Methods)
+      * [Media WPF Helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Media-Wpf-Helper)
+   * Data Layer
+   * Conventions
 3. Backend
    1. Rest Helpers
    2. Conventions
+
+
 
