@@ -1,0 +1,1 @@
+This wiki is documented by Language App Team. Source code is copy-righted and IP reserved.
