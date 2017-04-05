@@ -12,7 +12,7 @@
       * [Content management helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Content-Management-Helper)
       * [BasePage Helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/BasePage-Helper-Methods)
       * [Media WPF Helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Media-Wpf-Helper)
-      * [Usage Of Usercontrol]https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Usage-Of-Usercontrol
+      * [Usage Of Usercontrol](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Usage-Of-Usercontrol)
    * Data Layer
    * Conventions
 3. Backend
