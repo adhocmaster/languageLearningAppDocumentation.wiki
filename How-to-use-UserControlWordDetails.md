@@ -23,7 +23,13 @@
 
     private void OpenDetails()
     {
+            //way-1
             UserControlWordDetails ucWordDetails = new UserControlWordDetails();
+            or
+            //way-2
+            UserControlWordDetails ucWordDetails = new UserControlWordDetails(wordId);
+
+
             ucWordDetails.UserControlWordDetailsLoadedEvent += ucWordList_UserControlWordDetailsLoadedEvent;
             ucWordDetails.UserControlWordDetailsCloseEvent += ucWordDetails_UserControlWordDetailsCloseEvent;
             UserControlPanel.Children.Add(ucWordDetails);
@@ -37,12 +43,19 @@
             UserControlWordDetails ucWordDetails = sender as UserControlWordDetails;
 
             var vm = (viewModel as StudyModuleManagementViewModel);
+
+            //if chose way-1
             ucWordDetails.SetData(vm.SelectedContent.id, vm.wordService, vm.mediaService);
-            //ucWordDetails.SetData(wordId, vm.wordService, vm.mediaService);
+            else
+            //if chose way-2
+            ucWordDetails.SetData(vm.wordService, vm.mediaService);
+
 
             ucWordDetails.UserControlWordDetailsLoadedEvent -= ucWordList_UserControlWordDetailsLoadedEvent;
         }
+
 ### while closing usercontrol in dialog
+
         void ucWordDetails_UserControlWordDetailsCloseEvent(object sender, EventArgs e)
         {
             ucWordDetails.UserControlWordDetailsCloseEvent -= ucWordDetails_UserControlWordDetailsCloseEvent;
