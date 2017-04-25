@@ -35,13 +35,6 @@ After setting up the control, we now move on to the events that it fires. It has
 * __ExerciseUnselectedEvent__ : This event has delegate prototype `void <function_name> (object, ExerciseModel)`. It is fired when a new exercise has been deselected and sends the newly discarded _ExerciseModel_. 
 
 # Sample Code
-        internal override void InitBindings ()
-        {
-            ExerciseDashboard.ExerciseSelectionEvent += ExerciseDashboard_ExerciseSelectionEvent;
-            ExerciseDashboard.ExerciseUnselectionEvent += ExerciseDashboard_ExerciseUnselectionEvent;
-            ExerciseDashboard.ExerciseDashboardControlCloseEvent += ExerciseDashboard_ExerciseDashboardControlCloseEvent;
-        }
-
         void ExerciseDashboard_ExerciseDashboardControlCloseEvent ( object sender, List<ExerciseModel> e )
         {
             List<ExerciseModel> newList = new List<ExerciseModel> ( e );
