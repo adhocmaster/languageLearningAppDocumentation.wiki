@@ -44,4 +44,12 @@
 	
 }  
 
-
+**http://localhost:9090/data-api/option-vocabulary**    
+{   
+"text" : "vocab option 1",  
+"mark": "5",   
+"difficultyLevel": "BEGINNER",  
+"language": "AR",   
+"answer":0,   
+"exerciseId" : "12534"   
+}    
