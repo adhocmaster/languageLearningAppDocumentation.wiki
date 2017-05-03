@@ -1,3 +1,14 @@
+**http://localhost:9090/data-api/fillInTheBlankExercise**    
+{  
+	"text": "who is your fav player?",         
+	"language": "EN_AU",  
+	"difficultyLevel": "BEGINNER",  
+	"mark": "4",  
+	"startingPosition": "3"  
+}
+
+
+
 **http://localhost:9090/data-api/option-fillInTheBlank**  
 
 {  
