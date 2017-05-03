@@ -7,7 +7,7 @@
 	"startingPosition": "3"  
 }
 
-**http://192.168.31.80:9090/data-api/MCQExercise**   
+**http://localhost:9090/data-api/MCQExercise**   
 {  
 	"text": "what is mcq exercise?",  
 	"language": "EN",  
