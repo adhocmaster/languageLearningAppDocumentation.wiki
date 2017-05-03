@@ -15,7 +15,14 @@
 	"mark": "10"    
 }   
 
-
+**http://localhost:9090/data-api/vocabularyExercise**   
+{  
+	"text" : "what is vocabulary?",  
+	"mark": "5",  
+	"difficultyLevel": "BEGINNER",  
+	"language": "AR"  
+	
+}  
 
 **http://localhost:9090/data-api/option-fillInTheBlank**  
 
@@ -36,4 +43,5 @@
 	"answer" : 0  
 	
 }  
+
 
