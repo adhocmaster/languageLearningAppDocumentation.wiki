@@ -7,6 +7,14 @@
 	"startingPosition": "3"  
 }
 
+**http://192.168.31.80:9090/data-api/MCQExercise**   
+{  
+	"text": "what is mcq exercise?",  
+	"language": "EN",  
+	"difficultyLevel" : "EXPERT",  
+	"mark": "10"    
+}   
+
 
 
 **http://localhost:9090/data-api/option-fillInTheBlank**  
