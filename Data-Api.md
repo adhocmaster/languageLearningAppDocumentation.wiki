@@ -53,3 +53,9 @@
 "answer":0,   
 "exerciseId" : "12534"   
 }    
+
+**http://localhost:9090/data-api/extra/exercise/copy**   
+{  
+	"id": "12534",  
+	"ownerId": "0"  
+}  
