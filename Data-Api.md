@@ -57,6 +57,6 @@
 **http://localhost:9090/data-api/extra/exercise/copy**   
 {  
 	"id": "12534",  
-	"ownerId": "0", 
-        "mark" : "4"    
+	"ownerId": "0",     
+        "mark" : "4"       
 }  
