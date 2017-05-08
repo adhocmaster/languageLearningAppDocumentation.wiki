@@ -66,7 +66,7 @@ http://localhost:9090/data-api/examparticipationexercise
 	"examParticipationId" : "1289",   
 	"examId" : "3423",    
 	"exerciseId" : "2343",     
-	"answer": "Here Goes some solution { \"examples\" :   \"more examples\" }",   
+	"answer": "Here Goes some solution { \\"examples\\" :   \\"more examples\\" }",   
 	"mark": "34"    
 }     
 http://localhost:9090/data-api/examparticipation     
