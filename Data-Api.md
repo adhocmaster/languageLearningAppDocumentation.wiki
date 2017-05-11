@@ -74,4 +74,16 @@ http://localhost:9090/data-api/examparticipation
 	"examId": "12565",       
 	"studentId": "5"      
 }
-
+http://192.168.31.80:9090/data-api/studymodule     
+{
+	"id":12497,    
+	"text":"module 01",    
+	"tag":"",     
+	"type":"StudyModule",    
+	"ownerId":4,     
+	"translationId":0,    
+	"visibility":"PUBLIC",    
+	"language":"EN",     
+	"contents":["http://192.168.31.80:9090/data-api/word/6","http://192.168.31.80:9090/data-api/word/7","http://192.168.31.80:9090/data-api/word/4"]      
+	
+}      
