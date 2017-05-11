@@ -9,3 +9,6 @@
     backEndWrapper.ResumeSelfRecord();
 ### To stop recording
     backEndWrapper.StopSelfRecord();
+
+### while closing scope/life cycle of backEndWrapper object, use
+    backEndWrapper.ReleaseResources();
