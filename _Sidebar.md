@@ -14,6 +14,7 @@
       * [Media WPF Helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Media-Wpf-Helper)
       * [Usage Of Usercontrol](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Usage-Of-Usercontrol)
       * [How to make voice call](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/How-to-make-voice-call)
+      * [How to record my voice](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/How-to-record-my-voice)
    * Data Layer
    * Conventions
 3. Backend
