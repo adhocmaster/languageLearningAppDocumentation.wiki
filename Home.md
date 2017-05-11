@@ -19,6 +19,7 @@ This wiki is for both desktop and backend developers for Language Learning Appli
       * [BasePage Helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/BasePage-Helper-Methods)
       * [Media WPF Helper](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Media-Wpf-Helper)
       * [Usage Of Usercontrol](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Usage-Of-Usercontrol)
+      * [How to make voice call](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/How-to-make-voice-call)
    * Data Layer
    * Conventions
 3. Backend
