@@ -10,6 +10,8 @@
     backEndWrapper.StartVoiceCallRecord("callid");
 ### To pause this call record
     backEndWrapper.PauseVoiceCallRecord("callid");
+### To resume paused call record
+    backEndWrapper.ResumeVoiceCallRecord("callid");
 ### To stop recording
     backEndWrapper.StopVoiceCallRecord("callid");
 ### To add another participant in that call
