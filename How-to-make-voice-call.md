@@ -6,14 +6,22 @@
     backEndWrapper.StartVoiceCall("callid");  // here callid is the identifier of a call session
 ### To add any participant in a call
     backEndWrapper.AddParticipant("callid", ip, port);
+### To mute this call (you will listen others but they won't)
+    backEndWrapper.MuteVoiceCallFor("callid");
+### To unmute this call
+    backEndWrapper.UnmuteVoiceCallFor("callid");
+### To hold this call (you will not listen but conversation will going on between others)
+    backEndWrapper.HoldVoiceCallFor("callid");
+### To unhold this call
+    backEndWrapper.UnholdVoiceCallFor("callid");
 ### To record this call
     backEndWrapper.StartVoiceCallRecord("callid");
 ### To pause this call record
     backEndWrapper.PauseVoiceCallRecord("callid");
 ### To resume paused call record
     backEndWrapper.ResumeVoiceCallRecord("callid");
-### To stop recording
-    backEndWrapper.StopVoiceCallRecord("callid");
+### To stop recording and this will return the recorded filename
+    String filenameWithPath = backEndWrapper.StopVoiceCallRecord("callid");
 ### To add another participant in that call
     backEndWrapper.AddParticipant("callid", ip, port);
 ### To remove any participant
