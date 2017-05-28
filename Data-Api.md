@@ -87,3 +87,5 @@ http://192.168.31.80:9090/data-api/studymodule
 	"contents":["http://192.168.31.80:9090/data-api/word/6","http://192.168.31.80:9090/data-api/word/7","http://192.168.31.80:9090/data-api/word/4"]      
 	
 }      
+
+http://localhost:9090/data-api/exam/search/findExpiredExamsBetween?language=EN&date1=2017-10-15&date2=2017-10-26      
