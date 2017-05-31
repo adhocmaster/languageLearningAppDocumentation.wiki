@@ -16,13 +16,17 @@
 }   
 
 **http://localhost:9090/data-api/vocabularyExercise**   
-{  
-	"text" : "what is vocabulary?",  
-	"mark": "5",  
-	"difficultyLevel": "BEGINNER",  
-	"language": "AR"  
-	
-}  
+{   
+"text" : "new what is vocabulary?",   
+"mark": "5",   
+"difficultyLevel": "BEGINNER",   
+"language": "EN",    
+"copiedFromId" : 0,    
+"mediaSet": [     
+    "http://localhost:9090/data-api/media/10",    
+    "http://localhost:9090/data-api/media/11"    
+  ]   
+}    
 
 **http://localhost:9090/data-api/option-fillInTheBlank**  
 
