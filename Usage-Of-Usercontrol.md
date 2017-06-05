@@ -1,1 +1,2 @@
 * [UserControlWordDetails](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/How-to-use-UserControlWordDetails)
+* [UserControlReportVisualizer](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/How-to-use-DataVisualization-Usercontrol)
