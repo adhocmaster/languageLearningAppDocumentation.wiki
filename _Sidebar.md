@@ -20,7 +20,8 @@
 3. Backend
    1. Rest Helpers
    2. Conventions
-
-4. Installation
+4. Installer Project
+   * [how-to-build-wpf-project-with-setup](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/how-to-build-wpf-project-with-setup)
+5. Installation
    * [Requirements](https://github.com/adhocmaster/languageLearningAppDocumentation/wiki/Installation)
 
