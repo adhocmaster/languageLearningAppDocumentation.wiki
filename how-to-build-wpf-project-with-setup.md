@@ -1,0 +1,2 @@
+# How to add installer project to build setup file
+Please follow the following link [how-to-build-wpf-project-with-setup](https://feru007.blogspot.com/2017/11/how-to-build-wpf-project-with-setup.html).
